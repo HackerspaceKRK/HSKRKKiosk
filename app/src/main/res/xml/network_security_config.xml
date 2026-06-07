@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The kiosk runs on a trusted LAN and talks to arbitrary, config-driven hosts (the config
+     server, RTSP cameras, and door-relay endpoints), all over plain HTTP. Permit cleartext
+     globally rather than enumerating hosts. -->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="true" />
+</network-security-config>
